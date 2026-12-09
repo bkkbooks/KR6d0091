@@ -8,7 +8,7 @@ body:
   hash: sha256:7d2143cb63309f4b8175937e207e6f513c0b0771d1d50239f3cdc7927880d4fc
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經演義卷第四之二, id: KR6d0091_X_4b-juan-start, juan_n: 4b, jhead: 妙法蓮華經演義卷第四之二}
-  - {type: 其他, offset: 6906, content: 見寶塔品第十一, id: KR6d0091_X_4b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 6906, content: 見寶塔品第十一, id: KR6d0091_X_4b-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 17098, content: 妙法蓮華經演義卷第四之二, id: KR6d0091_X_4b-juan-end, juan_n: 4b, jhead: 妙法蓮華經演義卷第四之二}
 metadata:
   title: 法華經演義
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0625.xml
     old_id: X33n0625
-hash: sha256:5aa7dffa06c5a7bb24050bf5f21235d680d6e5670ff188098ca29a842e63c8f6
+hash: sha256:ce0455b89938cd81134fe61e779c534bfcc80e9fa3c3bf6654c53ced1c39b6ca

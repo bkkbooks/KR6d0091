@@ -8,8 +8,8 @@ body:
   hash: sha256:72a5041865f4681e96850b5579b69fa5d6847c86e0deecf18cd3684173ecae16
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經演義卷第三之二, id: KR6d0091_X_3b-juan-start, juan_n: 3b, jhead: 妙法蓮華經演義卷第三之二}
-  - {type: 其他, offset: 2023, content: 授記品第六, id: KR6d0091_X_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 7247, content: 化城喻品第七, id: KR6d0091_X_3b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 2023, content: 授記品第六, id: KR6d0091_X_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7247, content: 化城喻品第七, id: KR6d0091_X_3b-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11952, content: 妙法蓮華經演義卷第三之二, id: KR6d0091_X_3b-juan-end, juan_n: 3b, jhead: 妙法蓮華經演義卷第三之二}
 metadata:
   title: 法華經演義
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0625.xml
     old_id: X33n0625
-hash: sha256:2668e86859466d414ecd205c726d14eadceae35b1b114f76ef917b98a9872f2d
+hash: sha256:bfdb0722ec2f4e9c69a9b15412e4a56b16b764ffc9d0902d8353b11f6917090a

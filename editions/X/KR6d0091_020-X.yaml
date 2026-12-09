@@ -8,8 +8,8 @@ body:
   hash: sha256:f164d9a3c0e211cc6dc5c8e06305368f1482a6e8700aa0f6bdf587768e6f0f45
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經演義卷第七之一, id: KR6d0091_X_7a-juan-start, juan_n: 7a, jhead: 妙法蓮華經演義卷第七之一}
-  - {type: 其他, offset: 34, content: 妙音菩薩品第二十四, id: KR6d0091_X_7a-mulu-1, level: '1'}
-  - {type: 其他, offset: 6407, content: 觀世音菩薩普門品第二十五, id: KR6d0091_X_7a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 34, content: 妙音菩薩品第二十四, id: KR6d0091_X_7a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6407, content: 觀世音菩薩普門品第二十五, id: KR6d0091_X_7a-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 14459, content: 妙法蓮華經演義卷第七之一, id: KR6d0091_X_7a-juan-end, juan_n: 7a, jhead: 妙法蓮華經演義卷第七之一}
 metadata:
   title: 法華經演義
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0625.xml
     old_id: X33n0625
-hash: sha256:6232fd51a68a1e9e395a8ccc672a905a063af354c0c11a6210400690eb30830c
+hash: sha256:a899dca1bced4e0585c27b732d948c71784f36f5e22f96866a44331d2262b44b

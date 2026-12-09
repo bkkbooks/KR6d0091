@@ -8,8 +8,8 @@ body:
   hash: sha256:a7aaf92e8ecd1d11616d10fd77df507c773814673e21897642b8261cd27ffce7
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經演義卷第五之二, id: KR6d0091_X_5b-juan-start, juan_n: 5b, jhead: 妙法蓮華經演義卷第五之二}
-  - {type: 其他, offset: 1482, content: 從地湧出品第十五, id: KR6d0091_X_5b-mulu-1, level: '1'}
-  - {type: 其他, offset: 12324, content: 如來壽量品第十六, id: KR6d0091_X_5b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 1482, content: 從地湧出品第十五, id: KR6d0091_X_5b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12324, content: 如來壽量品第十六, id: KR6d0091_X_5b-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 15604, content: 妙法蓮華經演義卷第五之二, id: KR6d0091_X_5b-juan-end, juan_n: 5b, jhead: 妙法蓮華經演義卷第五之二}
 metadata:
   title: 法華經演義
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0625.xml
     old_id: X33n0625
-hash: sha256:31a22b744b1e37a8db20a3f5ae8bc77bec9ca1342853d83f88afa6799b7035e1
+hash: sha256:a65d1dd1c7f158674d34b65f03bb6f550425bae4cbffaa3ba9e712a685e730e0

@@ -8,9 +8,9 @@ body:
   hash: sha256:9012a30c72c2ee0896af1d412e007f82b58dc89f048d9d714e62fbf968c71796
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經演義卷第四之一, id: KR6d0091_X_4a-juan-start, juan_n: 4a, jhead: 妙法蓮華經演義卷第四之一}
-  - {type: 其他, offset: 34, content: 五百弟子受記品第八, id: KR6d0091_X_4a-mulu-1, level: '1'}
-  - {type: 其他, offset: 10622, content: 授學無學人記品第九, id: KR6d0091_X_4a-mulu-2, level: '1'}
-  - {type: 其他, offset: 13329, content: 法師品第十, id: KR6d0091_X_4a-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 34, content: 五百弟子受記品第八, id: KR6d0091_X_4a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10622, content: 授學無學人記品第九, id: KR6d0091_X_4a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13329, content: 法師品第十, id: KR6d0091_X_4a-mulu-3, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 17127, content: 妙法蓮華經演義卷第四之一, id: KR6d0091_X_4a-juan-end, juan_n: 4a, jhead: 妙法蓮華經演義卷第四之一}
 metadata:
   title: 法華經演義
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0625.xml
     old_id: X33n0625
-hash: sha256:541b4339f0cda6c374b7535726c2c3dfe843808b3432d7281e15ac53f3299e78
+hash: sha256:b58bb70cc1935b7b46dda42ca0083187187900481c6b648f97f5d89a709ad3ca

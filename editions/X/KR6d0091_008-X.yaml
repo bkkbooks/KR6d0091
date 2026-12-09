@@ -8,7 +8,7 @@ body:
   hash: sha256:4156db5e89691c9e247b0f964694ffdc4c3a9a65cca80005c977c82780953dd7
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經演義卷第二之三, id: KR6d0091_X_2c-juan-start, juan_n: 2c, jhead: 妙法蓮華經演義卷第二之三}
-  - {type: 其他, offset: 34, content: 信解品第四, id: KR6d0091_X_2c-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 34, content: 信解品第四, id: KR6d0091_X_2c-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 19724, content: 妙法蓮華經演義卷第二之三, id: KR6d0091_X_2c-juan-end, juan_n: 2c, jhead: 妙法蓮華經演義卷第二之三}
 metadata:
   title: 法華經演義
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0625.xml
     old_id: X33n0625
-hash: sha256:0d93cea67f487c937f3b6c1bd3ab0c2174d054d634a041ea3fec28cabded85fa
+hash: sha256:6e031f41994329ef24cc085536c4137330a46ea4eaaee8d98f6515875131ac63

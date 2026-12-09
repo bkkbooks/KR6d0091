@@ -8,9 +8,9 @@ body:
   hash: sha256:3e3e6491777d146ecadab41b0196fb0861be345633f56c03531bab9e6c09bb8a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經演義卷第七之二, id: KR6d0091_X_7b-juan-start, juan_n: 7b, jhead: 妙法蓮華經演義卷第七之二}
-  - {type: 其他, offset: 34, content: 陀羅尼品第二十六, id: KR6d0091_X_7b-mulu-1, level: '1'}
-  - {type: 其他, offset: 2310, content: 妙莊嚴王本事品第二十七, id: KR6d0091_X_7b-mulu-2, level: '1'}
-  - {type: 其他, offset: 7081, content: 普賢菩薩勸發品第二十八, id: KR6d0091_X_7b-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 34, content: 陀羅尼品第二十六, id: KR6d0091_X_7b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2310, content: 妙莊嚴王本事品第二十七, id: KR6d0091_X_7b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7081, content: 普賢菩薩勸發品第二十八, id: KR6d0091_X_7b-mulu-3, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13054, content: 妙法蓮華經演義卷第七之二終, id: KR6d0091_X_7b-juan-end, juan_n: 7b, jhead: 妙法蓮華經演義卷第七之二終}
 metadata:
   title: 法華經演義
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0625.xml
     old_id: X33n0625
-hash: sha256:b116cc5d0f22142bc5d3c6b88f35a86f220d844cc8b5116f818a012e43eaa2ed
+hash: sha256:71cfcb33865f568efa2d320c3686d606265d6372e54ce22bce28bda3e04579a0

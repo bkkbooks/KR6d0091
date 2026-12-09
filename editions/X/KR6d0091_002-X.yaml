@@ -8,8 +8,8 @@ body:
   hash: sha256:884938337187d549c9e6250cde0acc0718f8d92d7c4f40e5f4321fbe809db165
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經演義卷第一之一, id: KR6d0091_X_1a-juan-start, juan_n: 1a, jhead: 妙法蓮華經演義卷第一之一}
-  - {type: 其他, offset: 34, content: 釋題分文, id: KR6d0091_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 2852, content: 序品第一, id: KR6d0091_X_1a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 34, content: 釋題分文, id: KR6d0091_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2852, content: 序品第一, id: KR6d0091_X_1a-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11934, content: 妙法蓮華經演義卷第一之一, id: KR6d0091_X_1a-juan-end, juan_n: 1a, jhead: 妙法蓮華經演義卷第一之一}
 metadata:
   title: 法華經演義
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0625.xml
     old_id: X33n0625
-hash: sha256:e837bb7817a9bb9dbad53d19bccd4f3ca1ee2f1afb9ecaf32d71f67894e83d61
+hash: sha256:942af1108a904a5369172e9fe2ea01cb6e2eae656b50d32f023c36f654b5d17e
